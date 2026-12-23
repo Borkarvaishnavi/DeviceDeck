@@ -6,7 +6,10 @@ An IoT device and maintenance ticket tracker. Labs and offices lose track of whi
 - Register and log in (JWT, hashed passwords)
 - Add, edit, delete, search and filter devices
 - Raise tickets and move them through Open, In progress and Resolved
-- Dashboard counts
+- Dashboard with clickable count cards and a resolved-tickets progress bar
+- Filter tickets by status and priority, and search by title
+- Export the device list to CSV
+- Light and dark mode
 - Each user sees only their own data
 
 ## Technologies
@@ -65,10 +68,13 @@ The first run downloads a temporary MongoDB, so it takes longer. Eight API tests
 - No automated frontend tests
 
 ## AI development experience
-TODO: describe how you actually used Code0 and any other AI tools.
+Claude (Anthropic) generated the starting code, tests, styling and this README outline. I then used the Code0 VS Code extension for the tasks below.
 
-| # | Task | Prompt | What it produced | What I verified or fixed | Outcome |
+[Write 3-4 lines in your own words: how Code0 helped, and where you had to correct it.]
+
+## Tasks done with Code0
+| # | Task | Prompt I gave | What Code0 produced | What I verified or fixed | Outcome |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
+| 1 | Understanding the request flow | [fill] | [fill] | [fill] | [fill] |
+| 2 | Test for invalid ticket status | [fill] | [fill] | [fill] | [fill] |
+| 3 | Warranty date field | [fill] | [fill] | [fill] | [fill] |
